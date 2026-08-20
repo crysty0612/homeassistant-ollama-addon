@@ -1,13 +1,6 @@
-![Project Maintenance][maintenance-shield]
-[![License][license-shield]](LICENSE)
-[![GitHub Activity][commits-shield]][commits]
-[![GitHub Last Commit][last-commit-shield]][commits]
+This was a fork for enabling iGPU without messing with the original repo.
+In latest versions SirUli introduced GPU related ENV config.
 
-![GitHub Stars][stars-shield]
-![GitHub Watchers][watchers-shield]
-![GitHub Forks][forks-shield]
-
-[![Community Forum][forum-shield]][forum]
 
 # Ollama Addon for Home Assistant WITH iGPU and VULKAN support enabled.
 Fork from: [SirUli]: https://github.com/SirUli/homeassistant-ollama-addon
